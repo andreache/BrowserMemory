@@ -1,0 +1,28 @@
+body {
+    background-color: lavender;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+#message {
+    color: purple;
+}
